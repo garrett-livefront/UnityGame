@@ -10,7 +10,14 @@
 /[Bb]uilds/
 /[Ll]ogs/
 /[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+sysinfo.txt
 *.log
+
+# Crash reports
+crashlytics-build.properties
+mono_crash.*
 
 # By default unity supports Blender asset imports, *.blend1 blender files do not need to be commited to version control.
 *.blend1
@@ -97,3 +104,47 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+
+
+######################################################################
+# OS / editor junk
+######################################################################
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+######################################################################
+# Visual Studio / Rider / VS Code generated files
+######################################################################
+.vs/
+.gradle/
+.idea/
+*.sln
+*.csproj
+*.unityproj
+*.user
+*.userprefs
+*.suo
+*.tmp
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.DotSettings.user
+.consulo/
+
+######################################################################
+# Unity asset store / packages extras (optional)
+######################################################################
+# Asset store tools plugin (optional to ignore)
+[Aa]ssets/AssetStoreTools*
+
+# JetBrains Rider plugin auto-generated files
+[Aa]ssets/Plugins/Editor/JetBrains*
